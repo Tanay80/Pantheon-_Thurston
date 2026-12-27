@@ -1,3 +1,5 @@
+# Sky map of the preferred axes (Fig. 3), with numbered stars and a key.
+# Run:  python sky_numbered.py   -> writes sky.png in the current folder. Needs numpy and matplotlib only.
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
@@ -9,7 +11,7 @@ def plot_ellipse(ax, l, b, l_err, b_err, color, label):
     l = (l + 180) % 360 - 180
     l = -l  # Flip left to right
     l_rad, b_rad = deg2rad(l), deg2rad(b)
-    ax.scatter(l_rad, b_rad, color=color, s=40, edgecolors='black', zorder=5, label=label)
+    ax.scatter(l_rad, b_rad, color=color, s=28, edgecolors='black', zorder=5, label=label)
     ellipse = mpatches.Ellipse(
         (l_rad, b_rad), deg2rad(2 * l_err), deg2rad(2 * b_err),
         edgecolor=color, facecolor=color, alpha=0.3, lw=1, zorder=4
@@ -64,41 +66,59 @@ fundamental_points = {
     'Soft X-ray effects': (118.00, 7.00),
 }
 
-fundamental_colors = [
-    'red', 'blue', 'green', 'orange', 'purple', 'cyan', 'magenta', 'lime',
-    'teal', 'yellow', 'pink', 'brown', 'gray', 'olive', 'chocolate', 'gold',
-    'navy', 'maroon', 'turquoise', 'darkgreen', 'darkorange', 'orchid',
-    'indigo', 'crimson', 'coral', 'slateblue', 'tomato', 'mediumseagreen', 'deeppink'
-]
 
-fig = plt.figure(figsize=(12, 6))
-ax = fig.add_subplot(111, projection='mollweide')
-ax.set_facecolor('#d0f0f8')
-plt.grid(True, color='black', ls='--', alpha=0.5)
+# Shorter names for the key (positions above are unchanged)
+short = {
+    'SN1a dipole': 'SNIa dipole',
+    'Handedness of spiral galaxies': 'Spiral-galaxy handedness',
+    'Anisotropy of cosmic acceleration': 'Cosmic acceleration',
+    'Distribution of fine structure constant': 'Fine-structure constant',
+    'Pantheon+ (Ωₘ, 90°) (Local matter underdensity)': r'Pantheon+ ($\Omega_m$, 90°)',
+    'Pantheon+ (H₀, 90°)': r'Pantheon+ ($H_0$, 90°)',
+}
+# Number offsets in points, only where stars are close together (default: right of the star)
+offset = {
+    'Anisotropy of cosmic acceleration': (-4, 5), 'SNe (Heliocentric frame)': (-6, -7),
+    'CMB octupole': (5, 0), 'Quasar - I': (3, -7), 'Large-scale velocity flows': (4, 2),
+    'Pantheon+ (H₀, 90°)': (-9, -4), 'Pantheon+ (Ωₘ, 90°) (Local matter underdensity)': (4, -4),
+    'Bulk flow-I': (4, 0), 'Bulk flow-II': (-10, -4), 'SN1a dipole': (4, 0),
+    'CMB dipole': (4, 0), 'CMB parity asymmetry': (-11, -2),
+}
+
+fig = plt.figure(figsize=(7, 4.9))
+ax = fig.add_axes([0.03, 0.29, 0.94, 0.70], projection='mollweide')
+ax.set_facecolor('#eef7fa')
+ax.grid(True, color='black', ls='--', lw=0.5, alpha=0.35)
 
 for label, p in points.items():
     plot_ellipse(ax, *p['coords'], p['l_err'], p['b_err'], p['color'], label)
 
-for (label, (l, b)), color in zip(fundamental_points.items(), fundamental_colors):
-    l = (l + 180) % 360 - 180
-    l = -l  # Flip left to right
-    ax.scatter(deg2rad(l), deg2rad(b), color=color, s=30, marker='*', edgecolors='black', zorder=6)
-    ax.text(deg2rad(l), deg2rad(b), f" {label}", fontsize=7, ha='left', va='center', color='black')
+for n, (label, (l, b)) in enumerate(fundamental_points.items(), 1):
+    l = -((l + 180) % 360 - 180)  # Flip left to right
+    ax.scatter(deg2rad(l), deg2rad(b), color='black', s=16, marker='*', linewidths=0, zorder=6)
+    ax.annotate(str(n), (deg2rad(l), deg2rad(b)), xytext=offset.get(label, (3.5, 0)), textcoords='offset points',
+                fontsize=7.5, ha='left', va='center', zorder=7)
 
 xticks_deg = [150, 120, 90, 60, 30, 0, 330, 300, 270, 240, 210]
-xticks_deg_flipped = [-((x + 180) % 360 - 180) for x in xticks_deg]
-xticks = deg2rad(xticks_deg_flipped)
-ax.set_xticks(xticks)
-ax.set_xticklabels([f"{deg}°" for deg in xticks_deg])
-
+ax.set_xticks(deg2rad([-((x + 180) % 360 - 180) for x in xticks_deg]))
+ax.set_xticklabels([])
+for x in xticks_deg:   # longitudes along b = -52 deg, away from the data
+    ax.text(deg2rad(-((x + 180) % 360 - 180)), deg2rad(-52), f"{x}°", fontsize=7, color='0.35', ha='center', va='center')
 yticks_deg = np.arange(-75, 90, 15)
 ax.set_yticks(deg2rad(yticks_deg))
-ax.set_yticklabels([f"{t}°" for t in yticks_deg])
+ax.set_yticklabels([f"{t}°" for t in yticks_deg], fontsize=7)
 
-handles = [plt.Line2D([0], [0], marker='o', color='w', label=label,
-                       markerfacecolor=p['color'], markersize=8, markeredgecolor='black')
-           for label, p in points.items()]
-plt.legend(handles=handles, loc='lower left', fontsize=8)
+names = {'B-I_CS': 'B-I (CS)', 'B-I_DW': 'B-I (DW)', 'B-I_LVMF': 'B-I (LVMF)', 'B-I_MF': 'B-I (MF)',
+         'R×H²/S²': r'$\mathbb{R}\times\mathbb{H}^2/S^2$'}
+handles = [plt.Line2D([0], [0], marker='o', color='w', label=names.get(k, k), markerfacecolor=p['color'],
+                      markersize=6, markeredgecolor='black') for k, p in points.items()]
+fig.legend(handles=handles, loc='center', bbox_to_anchor=(0.5, 0.262), ncol=6, fontsize=7.5, frameon=False,
+           handletextpad=0.1, columnspacing=1.4)
 
-plt.tight_layout()
-plt.savefig("sky.png", dpi=300)
+rows = 7
+for n, label in enumerate(fundamental_points, 1):
+    col, row = divmod(n - 1, rows)
+    fig.text(0.035 + 0.245 * col, 0.215 - 0.031 * row, f"{n}  {short.get(label, label)}", fontsize=7.5, va='center')
+
+fig.savefig("sky.png", dpi=400)
+print("Saved the numbered sky map (28 stars) as sky.png")
