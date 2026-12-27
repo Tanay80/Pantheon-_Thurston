@@ -37,7 +37,7 @@ params:
     prior:
       min: 0.2
       max: 0.5
-    latex: \Omega_M
+    latex: \Omega_m
   om_k:
     prior:
       min: 0
