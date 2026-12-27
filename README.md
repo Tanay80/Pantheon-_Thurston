@@ -138,7 +138,7 @@ Run these **from the main folder**, not from inside `analysis/`:
 | `python analysis/compare_z.py` | z_HD against z_CMB (table 5) |
 | `python analysis/check3_all.py` | minimum χ² of every chain |
 | `python analysis/plot_fig2.py` | contour plots, saved in `rh2s2/` and `solv/` |
-| `python analysis/sky.py` | sky map, saved as `sky.png` (the fitted values are typed in the script) |
+| `python analysis/sky.py` | sky map, saved as `sky.png` (the 68% axis regions are computed from the chains) |
 
 ### Two things to watch
 
