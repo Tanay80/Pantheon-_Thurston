@@ -15,6 +15,12 @@ def plot_ellipse(ax, l, b, l_err, b_err, color, label):
         edgecolor=color, facecolor=color, alpha=0.3, lw=1, zorder=4
     )
     ax.add_patch(ellipse)
+    # draw the part that crosses l = 180 deg again on the other edge of the map
+    if abs(l) + abs(l_err) > 180:
+        shift = -2 * np.pi if l > 0 else 2 * np.pi
+        ax.add_patch(mpatches.Ellipse(
+            (l_rad + shift, b_rad), deg2rad(2 * l_err), deg2rad(2 * b_err),
+            edgecolor=color, facecolor=color, alpha=0.3, lw=1, zorder=4))
 
 points = {
     'R×H²/S²': {'coords': (170.111, -0.383), 'l_err': 99.796, 'b_err': 36.336, 'color': 'red'},
