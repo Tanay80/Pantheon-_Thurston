@@ -1,0 +1,86 @@
+
+ lcdm/lcdm_chains/chain.1.txt rows = 40374
+  h            mean = 0.7344  std = 0.0101
+  om_im        mean = 0.3345  std = 0.0181
+  M0           mean = -19.2476  std = 0.0292
+  chi2         mean = 1525.4087  std = 2.4286  min = 1522.42
+  chi2__import mean = 1525.4087  std = 2.4286
+   lcdm/lcdm_chains/chain_polychord_raw/chain.stats - We denote this as log(Z) = mu +/- sigma.
+   lcdm/lcdm_chains/chain_polychord_raw/chain.stats log(Z)       =  -0.771894154547108E+003 +/-   0.938342116748708E-001
+
+ rh2s2/rh2s2_chains/chain.1.txt rows = 56620
+  h            mean = 0.7331  std = 0.0104
+  sigma        mean = 0.0015  std = 0.0053
+  e2           mean = 0.1060  std = 0.0580
+  om_im        mean = 0.3294  std = 0.0218
+  om_k         mean = 0.0008  std = 0.0227
+  la           mean = 170.1112  std = 99.7963
+  sin_ba       mean = -0.0053  std = 0.5392
+  M0           mean = -19.2483  std = 0.0301
+  ba           mean = -0.3831  std = 36.3357
+  chi2         mean = 1522.0692  std = 3.9141  min = 1512.96
+  chi2__import mean = 1522.0692  std = 3.9141
+   rh2s2/rh2s2_chains/chain_polychord_raw/chain.stats - We denote this as log(Z) = mu +/- sigma.
+   rh2s2/rh2s2_chains/chain_polychord_raw/chain.stats log(Z)       =  -0.776495533057754E+003 +/-   0.132815673840932E+000
+
+ nil/nil_chains/chain.1.txt rows = 56410
+  h            mean = 0.7332  std = 0.0101
+  sigma        mean = -0.0002  std = 0.0049
+  e2           mean = 0.1045  std = 0.0587
+  om_im        mean = 0.3215  std = 0.0249
+  om_k         mean = 0.0105  std = 0.0093
+  la           mean = 163.3864  std = 99.6835
+  sin_ba       mean = 0.0015  std = 0.5336
+  M0           mean = -19.2479  std = 0.0292
+  ba           mean = 0.0468  std = 36.0665
+  chi2         mean = 1521.8184  std = 3.8174  min = 1512.94
+  chi2__import mean = 1521.8184  std = 3.8174
+   nil/nil_chains/chain_polychord_raw/chain.stats - We denote this as log(Z) = mu +/- sigma.
+   nil/nil_chains/chain_polychord_raw/chain.stats log(Z)       =  -0.776769372404822E+003 +/-   0.134702100728457E+000
+
+ solv/solv_chains/chain.1.txt rows = 56410
+  h            mean = 0.7332  std = 0.0101
+  sigma        mean = -0.0002  std = 0.0049
+  e2           mean = 0.1045  std = 0.0587
+  om_im        mean = 0.3215  std = 0.0249
+  om_k         mean = 0.0105  std = 0.0093
+  la           mean = 163.3864  std = 99.6835
+  sin_ba       mean = 0.0015  std = 0.5336
+  M0           mean = -19.2479  std = 0.0292
+  ba           mean = 0.0468  std = 36.0665
+  chi2         mean = 1521.8184  std = 3.8174  min = 1512.94
+  chi2__import mean = 1521.8184  std = 3.8174
+   solv/solv_chains/chain_polychord_raw/chain.stats - We denote this as log(Z) = mu +/- sigma.
+   solv/solv_chains/chain_polychord_raw/chain.stats log(Z)       =  -0.776769372404822E+003 +/-   0.134702100728457E+000
+
+rh2s2: 56620 samples
+  Ok 95% interval: [-0.044, 0.049]
+  L0/R0 (consistent a0,b0): 99% lower = 2.234 | 95% lower = 2.628 | median = 4.78
+  L0/R0 (manuscript formula): 99% lower = 2.275 | 95% lower = 2.684 | median = 4.87
+
+nil: 56410 samples
+  Ok 95% upper limit: 0.029
+  L0/R0 (consistent a0,b0): 99% lower = 1.415 | 95% lower = 1.771 | median = 3.30
+  L0/R0 (manuscript formula): 99% lower = 1.431 | 95% lower = 1.805 | median = 3.36
+
+solv: 56410 samples
+  Ok 95% upper limit: 0.029
+  L0/R0 (consistent a0,b0): 99% lower = 2.830 | 95% lower = 3.542 | median = 6.60
+  L0/R0 (manuscript formula): 99% lower = 2.862 | 95% lower = 3.610 | median = 6.71
+rh2s2: n=64 real dchi2=8.79 | mock median=5.63 95%=13.19 p=0.200 | frac(e2>0.19)=0.58 | sigma mean=0.0009 std=0.0058 | Ok 95%=0.060
+nil: n=64 real dchi2=8.82 | mock median=5.06 95%=11.91 p=0.123 | frac(e2>0.19)=0.45 | sigma mean=-0.0031 std=0.0039 | Ok 95%=0.030
+solv: n=64 real dchi2=8.82 | mock median=5.06 95%=11.91 p=0.123 | frac(e2>0.19)=0.45 | sigma mean=-0.0031 std=0.0039 | Ok 95%=0.030
+rh2s2  zHD  dchi2=8.79 p=0.200 sigma=-0.0024 e2=0.200 Ok=-0.0000 l=20 b=25
+rh2s2  zCMB dchi2=11.62 p=0.092 sigma=-0.0042 e2=0.200 Ok=-0.0082 l=20 b=25
+nil    zHD  dchi2=8.82 p=0.123 sigma=-0.0028 e2=0.200 Ok=0.0014 l=20 b=25
+nil    zCMB dchi2=12.03 p=0.077 sigma=-0.0049 e2=0.200 Ok=0.0070 l=20 b=25
+solv   zHD  dchi2=8.82 p=0.123 sigma=-0.0028 e2=0.200 Ok=0.0014 l=20 b=25
+solv   zCMB dchi2=12.03 p=0.077 sigma=-0.0049 e2=0.200 Ok=0.0070 l=20 b=25
+rh2s2 sigma 95% interval: [-0.0077, 0.0114]
+rh2s2 om_k 95% interval: [-0.0439, 0.0487]
+rh2s2 om_im 95% interval: [0.2877, 0.3735]
+rh2s2 e2 95% interval: [0.0059, 0.1960]
+solv sigma 95% interval: [-0.0086, 0.0092]
+solv om_k 95% interval: [0.0004, 0.0352]
+solv om_im 95% interval: [0.2653, 0.3665]
+solv e2 95% interval: [0.0057, 0.1963]

@@ -153,7 +153,7 @@ def my_likelihood(h, sigma, e2, om_im, om_k, la, ba, M0, wbar):
         return -1e30
 
     alpha = ang_sep(ls, bs, la, ba)
-    t2 = (np.cos(alpha)**2)[mask]
+    t2 = (np.sin(alpha)**2)[mask]   # alpha here = angle from z-axis; sin^2 = cos^2 of the paper's alpha
 
     tau_end = TAU_END
     for _ in range(4):
@@ -180,6 +180,8 @@ def my_likelihood(h, sigma, e2, om_im, om_k, la, ba, M0, wbar):
     I = dist_int(sol, e2, t2, tau_i)
     if np.any(I <= 0) or not np.all(np.isfinite(I)):
         return -1e30
+        
+    I = I * (1 + (om_k/2) * (h*I)**2 * (1 - t2))                    #Focussing effects
 
     temp = np.empty_like(z)
     temp[~mask] = m_b_corr[~mask] - M0 - mu_host[~mask]

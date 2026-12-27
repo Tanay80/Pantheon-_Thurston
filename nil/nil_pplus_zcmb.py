@@ -180,6 +180,8 @@ def my_likelihood(h, sigma, e2, om_im, om_k, la, ba, M0, wbar):
     I = dist_int(sol, e2, t2, tau_i)
     if np.any(I <= 0) or not np.all(np.isfinite(I)):
         return -1e30
+        
+    I = I * (1 + (om_k/2) * (h*I)**2 * (1 - t2))                    #Focussing effects
 
     temp = np.empty_like(z)
     temp[~mask] = m_b_corr[~mask] - M0 - mu_host[~mask]

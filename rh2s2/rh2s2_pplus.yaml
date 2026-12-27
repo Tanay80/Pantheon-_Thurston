@@ -26,10 +26,14 @@ params:
         prior: {min: 0, max: 360}
         latex: l_a
             
+    sin_ba:
+        prior: {min: -1, max: 1}
+        drop: True
+        latex: \sin b_a
     ba:
-        prior: {min: -90, max: 90}
+        value: "lambda sin_ba: np.degrees(np.arcsin(sin_ba))"
         latex: b_a
-            
+
     M0:
         prior: {min: -21, max: -18}
         latex: M_0

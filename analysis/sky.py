@@ -17,21 +17,21 @@ def plot_ellipse(ax, l, b, l_err, b_err, color, label):
     ax.add_patch(ellipse)
 
 points = {
-    'R×H²/S²': {'coords': (162.931, 3.639), 'l_err': 101.871, 'b_err': 46.662, 'color': 'red'},
-    'Nil': {'coords': (167.639, -1.443), 'l_err': 99.775, 'b_err': 48.443, 'color': 'green'},
-    'Solv': {'coords': (175.031, -2.855), 'l_err': 100.032, 'b_err': 48.387, 'color': 'blue'},
+    'R×H²/S²': {'coords': (170.111, -0.383), 'l_err': 99.796, 'b_err': 36.336, 'color': 'red'},
+    'Nil / Solv': {'coords': (163.386, 0.047), 'l_err': 99.684, 'b_err': 36.067, 'color': 'blue'},
     'B-I_CS': {'coords': (290.3, 9), 'l_err': -14.15, 'b_err': 17, 'color': 'yellow'},
     'B-I_DW': {'coords': (214, -41.6), 'l_err': -6, 'b_err': 7.15, 'color': 'brown'},
     'B-I_LVMF': {'coords': (222, -46), 'l_err': -5, 'b_err': 6.6, 'color': 'pink'},
     'B-I_MF': {'coords': (289.9, 10), 'l_err': -12.9, 'b_err': -1, 'color': 'violet'}
 }
 
+# (l, b) in degrees. Entries marked # b = 90 - theta come from Zhao & Santos (arXiv:1604.05484),
+# whose table lists the polar angle theta instead of the latitude b.
 fundamental_points = {
     'CMB dipole': (264.02, 48.25),
-    'CMB quadrupole': (238.50, 13.40),
-    'CMB octupole': (239.00, 25.70),
-    'CMB parity asymmetry': (279.73, 45.82),
-    'CMB kinematic dipole': (264.00, 42.00),
+    'CMB quadrupole': (238.50, 76.60),  # b = 90 - theta
+    'CMB octupole': (239.00, 64.30),  # b = 90 - theta
+    'CMB parity asymmetry': (279.73, 44.18),  # b = 90 - theta
     'SN1a dipole': (297, 3),
     'SN-Q (HC)': (316.08, 4.53),
     'SN-Q (DF)': (327.55, 51.01),
@@ -39,15 +39,15 @@ fundamental_points = {
     'SNe (Heliocentric frame)': (252.00, 65.00),
     'TGSS radio galaxies': (243.00, 45.00),
     'NVSS radio galaxies': (253.00, 27.00),
-    'Handedness of spiral galaxies': (232.00, 158.50),
-    'Anisotropy of cosmic acceleration': (247.50, 23.40),
-    'Distribution of fine structure constant': (331.00, -104.00),
+    'Handedness of spiral galaxies': (232.00, -68.50),  # b = 90 - theta
+    'Anisotropy of cosmic acceleration': (247.50, 66.60),  # b = 90 - theta
+    'Distribution of fine structure constant': (331.00, -14.00),  # b = 90 - theta
     'Pantheon': (286.93, 27.02),
     'Pantheon+ (Ωₘ, 90°) (Local matter underdensity)': (308.40, -18.20),
     'Pantheon+ (H₀, 90°)': (313.40, -16.80),
     'Bulk flow-I': (297.00, -4.00),
     'Bulk flow-II': (298.00, -7.00),  
-    'Large-scale velocity flows': (282.00, 84.00),
+    'Large-scale velocity flows': (282.00, 6.00),  # b = 90 - theta
     'Galaxy cluster-I': (303.00, -27.00),
     'Galaxy cluster-II': (280.00, -15.00),  
     'GRB': (82.97, -15.09),

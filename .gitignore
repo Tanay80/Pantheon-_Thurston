@@ -1,0 +1,8 @@
+__pycache__/
+_to_delete/
+archive/
+# keep only the small, useful parts of the raw PolyChord output
+*/*_chains/chain_clusters/
+*/*_chains/chain_polychord_raw/*
+!*/*_chains/chain_polychord_raw/chain.stats
+!*/*_chains/chain_polychord_raw/chain.prior_info

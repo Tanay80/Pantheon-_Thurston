@@ -1,4 +1,4 @@
-import time, os
+import os
 import multiprocessing
 import numpy as np
 from scipy.integrate import solve_ivp, odeint
@@ -147,19 +147,13 @@ def dist_int(sol, e2_0, t2, tau_i):
     A_start = np.exp(lng(e2_0, t2))
     return (-tau_i / 2) * (integrand @ GL_W) / A_start
 
-_n = 0
 #Likelihood function
 def my_likelihood(h, sigma, e2, om_im, om_k, la, ba, M0, wbar):
-    global _n
-    _n += 1
-    if _n % 1000 == 0:
-        open("calls_%d.txt" % os.getpid(), "a").write("%f %d\n" % (time.time(), _n))
-        
     if (1 - om_k - om_im - sigma * sigma) < 0:
         return -1e30
 
     alpha = ang_sep(ls, bs, la, ba)
-    t2 = (np.cos(alpha)**2)[mask]
+    t2 = (np.sin(alpha)**2)[mask]   # alpha here = angle from z-axis; sin^2 = cos^2 of the paper's alpha
 
     tau_end = TAU_END
     for _ in range(4):
@@ -186,6 +180,8 @@ def my_likelihood(h, sigma, e2, om_im, om_k, la, ba, M0, wbar):
     I = dist_int(sol, e2, t2, tau_i)
     if np.any(I <= 0) or not np.all(np.isfinite(I)):
         return -1e30
+        
+    I = I * (1 + (om_k/4) * (h*I)**2 * t2)                                  #Focussing effects
 
     temp = np.empty_like(z)
     temp[~mask] = m_b_corr[~mask] - M0 - mu_host[~mask]

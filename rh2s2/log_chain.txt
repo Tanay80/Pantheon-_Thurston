@@ -1,0 +1,545 @@
+[0 : output] Output to be read-from/written-into folder 'rh2s2_chains', with prefix 'chain'
+[0 : output] Found existing info files with the requested output prefix: 'rh2s2_chains/chain'
+[0 : output] Will delete previous products ('force' was requested).
+[8 : import] Initialized external likelihood.
+[9 : import] Initialized external likelihood.
+[15 : import] Initialized external likelihood.
+[6 : import] Initialized external likelihood.
+[10 : import] Initialized external likelihood.
+[3 : import] Initialized external likelihood.
+[7 : import] Initialized external likelihood.
+[4 : import] Initialized external likelihood.
+[0 : import] Initialized external likelihood.
+[2 : import] Initialized external likelihood.
+[1 : import] Initialized external likelihood.
+[14 : import] Initialized external likelihood.
+[12 : import] Initialized external likelihood.
+[5 : import] Initialized external likelihood.
+[13 : import] Initialized external likelihood.
+[11 : import] Initialized external likelihood.
+[0 : polychord] `pypolychord` module loaded successfully from /home/tanay/PolyChordLite/build/lib.linux-x86_64-cpython-314/pypolychord
+[0 : polychord] Storing raw PolyChord output in 'rh2s2_chains/chain_polychord_raw'.
+[0 : model] Measuring speeds... (this may take a few seconds)
+[0 : model] Setting measured speeds (per sec): {import: 22.2}
+[0 : polychord] Parameter blocks and their oversampling factors:
+[0 : polychord] * 1 : ['h', 'sigma', 'e2', 'om_im', 'om_k', 'la', 'sin_ba', 'M0']
+[0 : polychord] Calling PolyChord...
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+
+PolyChord: Next Generation Nested Sampling
+copyright: Will Handley, Mike Hobson & Anthony Lasenby
+  version: 1.22.3
+  release: 22nd Nov 2025
+    email: wh260@mrao.cam.ac.uk
+
+Run Settings
+nlive    :     800
+nDims    :       8
+nDerived :       3
+Doing Clustering
+Synchronous parallelisation
+Generating equally weighted posteriors
+Generating weighted posteriors
+Clustering on posteriors
+Writing a resume file to rh2s2_chains/chain_polychord_raw/chain.resume
+
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+PolyChord: MPI is already initilised, not initialising, and will not finalize
+generating live points
+
+
+all live points generated
+
+number of repeats:           48
+started sampling
+
+_________________
+lives      | 800 |
+phantoms   |  47 |
+posteriors |7214 |
+equals     |   1 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =                7214
+nposterior =                7214
+nequals    =                   1
+nlike      =                8114
+<nlike>    =           0.13   (           0.00 per slice )
+log(Z)     =        -3124.25 +/-  0.71
+log(Z_1)   =        -3124.25 +/-  0.71 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |23960 |
+posteriors | 8591 |
+equals     |    4 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =                8024
+nposterior =                8591
+nequals    =                   3
+nlike      =              100886
+<nlike>    =         115.97   (           2.42 per slice )
+log(Z)     =        -1686.26 +/-  0.64
+log(Z_1)   =        -1686.26 +/-  0.64 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |32584 |
+posteriors |10601 |
+equals     |    6 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =                8830
+nposterior =               10601
+nequals    =                   4
+nlike      =              197660
+<nlike>    =         120.97   (           2.52 per slice )
+log(Z)     =        -1208.17 +/-  0.52
+log(Z_1)   =        -1208.17 +/-  0.52 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |37079 |
+posteriors |12809 |
+equals     |   11 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =                9642
+nposterior =               12809
+nequals    =                  13
+nlike      =              302836
+<nlike>    =         131.47   (           2.74 per slice )
+log(Z)     =        -1018.07 +/-  0.29
+log(Z_1)   =        -1018.07 +/-  0.29 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |38739 |
+posteriors |15173 |
+equals     |   39 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               10451
+nposterior =               15173
+nequals    =                  36
+nlike      =              412861
+<nlike>    =         137.53   (           2.87 per slice )
+log(Z)     =         -916.91 +/-  0.22
+log(Z_1)   =         -916.91 +/-  0.22 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |39533 |
+posteriors |17523 |
+equals     |   52 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               11256
+nposterior =               17523
+nequals    =                  64
+nlike      =              527288
+<nlike>    =         143.03   (           2.98 per slice )
+log(Z)     =         -862.15 +/-  0.17
+log(Z_1)   =         -862.15 +/-  0.17 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |39593 |
+posteriors |19878 |
+equals     |  106 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               12063
+nposterior =               19878
+nequals    =                 102
+nlike      =              647519
+<nlike>    =         150.29   (           3.13 per slice )
+log(Z)     =         -830.41 +/-  0.15
+log(Z_1)   =         -830.41 +/-  0.15 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |38526 |
+posteriors |22327 |
+equals     |  164 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               12867
+nposterior =               22327
+nequals    =                 162
+nlike      =              772715
+<nlike>    =         156.50   (           3.26 per slice )
+log(Z)     =         -810.62 +/-  0.13
+log(Z_1)   =         -810.62 +/-  0.13 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |35772 |
+posteriors |24862 |
+equals     |  237 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               13672
+nposterior =               24862
+nequals    =                 230
+nlike      =              902599
+<nlike>    =         162.35   (           3.38 per slice )
+log(Z)     =         -797.52 +/-  0.13
+log(Z_1)   =         -797.52 +/-  0.13 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |39069 |
+posteriors |27083 |
+equals     |  402 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               14479
+nposterior =               27083
+nequals    =                 395
+nlike      =             1036347
+<nlike>    =         167.19   (           3.48 per slice )
+log(Z)     =         -790.07 +/-  0.12
+log(Z_1)   =         -790.07 +/-  0.12 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |38504 |
+posteriors |29481 |
+equals     |  586 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               15288
+nposterior =               29481
+nequals    =                 602
+nlike      =             1171272
+<nlike>    =         168.66   (           3.51 per slice )
+log(Z)     =         -785.08 +/-  0.12
+log(Z_1)   =         -785.08 +/-  0.12 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |37306 |
+posteriors |31948 |
+equals     |  916 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               16096
+nposterior =               31948
+nequals    =                 923
+nlike      =             1307450
+<nlike>    =         170.22   (           3.55 per slice )
+log(Z)     =         -781.82 +/-  0.12
+log(Z_1)   =         -781.82 +/-  0.12 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |38297 |
+posteriors |34286 |
+equals     | 1524 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               16901
+nposterior =               34286
+nequals    =                1496
+nlike      =             1445427
+<nlike>    =         172.47   (           3.59 per slice )
+log(Z)     =         -779.79 +/-  0.12
+log(Z_1)   =         -779.79 +/-  0.12 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |37560 |
+posteriors |36705 |
+equals     | 2396 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               17715
+nposterior =               36705
+nequals    =                2386
+nlike      =             1588005
+<nlike>    =         178.22   (           3.71 per slice )
+log(Z)     =         -778.49 +/-  0.12
+log(Z_1)   =         -778.49 +/-  0.12 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |39051 |
+posteriors |38991 |
+equals     | 3892 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               18522
+nposterior =               38991
+nequals    =                3851
+nlike      =             1733145
+<nlike>    =         181.43   (           3.78 per slice )
+log(Z)     =         -777.70 +/-  0.13
+log(Z_1)   =         -777.70 +/-  0.13 (still evaluating)
+
+
+
+__________________
+lives      |  800 |
+phantoms   |39044 |
+posteriors |41400 |
+equals     | 6075 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       1 /       1
+ndead      =               19330
+nposterior =               41400
+nequals    =                6004
+nlike      =             1883331
+<nlike>    =         187.73   (           3.91 per slice )
+log(Z)     =         -777.22 +/-  0.13
+log(Z_1)   =         -777.22 +/-  0.13 (still evaluating)
+
+
+
+________________________________
+lives      |  258 |  187 |  355 |
+phantoms   |11357 | 8526 |18506 |
+posteriors |42147 |41814 |42681 |
+equals     | 6471 | 6421 | 7215 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       3 /       3
+ndead      =               20140
+nposterior =               43842
+nequals    =                7884
+nlike      =             2042206
+<nlike>    =         198.59   (           4.14 per slice )
+log(Z)     =         -776.91 +/-  0.13
+log(Z_1)   =         -777.54 +/-  0.13 (still evaluating)
+log(Z_2)   =         -778.11 +/-  0.13 (still evaluating)
+log(Z_3)   =         -778.72 +/-  0.13 (still evaluating)
+
+
+
+_______________________________________
+lives      |  236 |  208 |  189 |  167 |
+phantoms   |11086 | 9523 | 8785 | 8682 |
+posteriors |42939 |42314 |43142 |43247 |
+equals     | 7034 | 6766 | 7570 | 7622 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       4 /       4
+ndead      =               20947
+nposterior =               46161
+nequals    =                9481
+nlike      =             2198591
+<nlike>    =         195.48   (           4.07 per slice )
+log(Z)     =         -776.72 +/-  0.13
+log(Z_1)   =         -777.89 +/-  0.13 (still evaluating)
+log(Z_2)   =         -777.99 +/-  0.13 (still evaluating)
+log(Z_3)   =         -778.16 +/-  0.13 (still evaluating)
+log(Z_4)   =         -778.49 +/-  0.13 (still evaluating)
+
+
+
+_______________________________________
+lives      |  254 |  186 |  197 |  163 |
+phantoms   |11076 | 8900 | 9434 | 8028 |
+posteriors |43655 |42855 |43708 |43791 |
+equals     | 7373 | 7022 | 7862 | 7901 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       4 /       4
+ndead      =               21757
+nposterior =               48528
+nequals    =               10545
+nlike      =             2357215
+<nlike>    =         198.28   (           4.13 per slice )
+log(Z)     =         -776.61 +/-  0.13
+log(Z_1)   =         -777.78 +/-  0.13 (still evaluating)
+log(Z_2)   =         -777.90 +/-  0.13 (still evaluating)
+log(Z_3)   =         -778.05 +/-  0.13 (still evaluating)
+log(Z_4)   =         -778.34 +/-  0.13 (still evaluating)
+
+
+
+_______________________________________
+lives      |  249 |  198 |  191 |  162 |
+phantoms   |11368 | 9468 | 9701 | 8265 |
+posteriors |44411 |43370 |44257 |44291 |
+equals     | 7584 | 7175 | 8003 | 8032 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       4 /       4
+ndead      =               22563
+nposterior =               50848
+nequals    =               11123
+nlike      =             2516091
+<nlike>    =         198.59   (           4.14 per slice )
+log(Z)     =         -776.55 +/-  0.13
+log(Z_1)   =         -777.72 +/-  0.13 (still evaluating)
+log(Z_2)   =         -777.85 +/-  0.13 (still evaluating)
+log(Z_3)   =         -777.99 +/-  0.13 (still evaluating)
+log(Z_4)   =         -778.27 +/-  0.13 (still evaluating)
+
+
+
+_______________________________________
+lives      |  222 |  224 |  201 |  153 |
+phantoms   |10235 |11076 | 9830 | 7676 |
+posteriors |45202 |43932 |44799 |44820 |
+equals     | 7699 | 7249 | 8084 | 8114 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       4 /       4
+ndead      =               23379
+nposterior =               53272
+nequals    =               11505
+nlike      =             2675457
+<nlike>    =         199.21   (           4.15 per slice )
+log(Z)     =         -776.52 +/-  0.13
+log(Z_1)   =         -777.69 +/-  0.13 (still evaluating)
+log(Z_2)   =         -777.83 +/-  0.13 (still evaluating)
+log(Z_3)   =         -777.96 +/-  0.13 (still evaluating)
+log(Z_4)   =         -778.23 +/-  0.13 (still evaluating)
+
+
+
+_______________________________________
+lives      |  186 |  250 |  249 |  115 |
+phantoms   | 8900 |12247 |12095 | 5834 |
+posteriors |45911 |44540 |45430 |45338 |
+equals     | 7742 | 7295 | 8122 | 8149 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       4 /       4
+ndead      =               24192
+nposterior =               55738
+nequals    =               11683
+nlike      =             2834676
+<nlike>    =         199.02   (           4.15 per slice )
+log(Z)     =         -776.51 +/-  0.13
+log(Z_1)   =         -777.68 +/-  0.13 (still evaluating)
+log(Z_2)   =         -777.82 +/-  0.13 (still evaluating)
+log(Z_3)   =         -777.95 +/-  0.13 (still evaluating)
+log(Z_4)   =         -778.21 +/-  0.14 (still evaluating)
+
+
+
+_______________________________________
+lives      |  128 |  292 |  299 |   81 |
+phantoms   | 6044 |13275 |13641 | 4059 |
+posteriors |46546 |45285 |46117 |45764 |
+equals     | 7763 | 7324 | 8151 | 8163 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       4 /       4
+ndead      =               25000
+nposterior =               58231
+nequals    =               11758
+nlike      =             2993345
+<nlike>    =         198.34   (           4.13 per slice )
+log(Z)     =         -776.50 +/-  0.13
+log(Z_1)   =         -777.67 +/-  0.13 (still evaluating)
+log(Z_2)   =         -777.82 +/-  0.13 (still evaluating)
+log(Z_3)   =         -777.94 +/-  0.13 (still evaluating)
+log(Z_4)   =         -778.20 +/-  0.14 (still evaluating)
+
+
+
+______________________________________________
+lives      |  109 |  324 |  325 |   41 |    1 |
+phantoms   | 4647 |15880 |15681 | 2250 |  113 |
+posteriors |46989 |46092 |46952 |46042 |45780 |
+equals     | 7776 | 7342 | 8164 | 8167 | 8163 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       5 /       5
+ndead      =               25816
+nposterior =               60610
+nequals    =               11796
+nlike      =             3161590
+<nlike>    =         210.31   (           4.38 per slice )
+log(Z)     =         -776.50 +/-  0.13
+log(Z_1)   =         -777.67 +/-  0.13 (still evaluating)
+log(Z_2)   =         -777.87 +/-  0.13 (still evaluating)
+log(Z_3)   =         -777.93 +/-  0.13 (still evaluating)
+log(Z_4)   =         -778.19 +/-  0.14 (still evaluating)
+log(Z_5)   =         -780.69 +/-  0.15 (still evaluating)
+
+
+
+_______________________________________
+lives      |  361 |  388 |   19 |   32 |
+phantoms   |17354 |18221 | 1124 | 1932 |
+posteriors |47023 |47888 |46222 |47313 |
+equals     | 7349 | 8169 | 8169 | 7777 |
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+ncluster   =       4 /       6
+ndead      =               26623
+nposterior =               63029
+nequals    =               11811
+nlike      =             3335108
+<nlike>    =         216.90   (           4.52 per slice )
+log(Z)     =         -776.50 +/-  0.13
+log(Z_1)   =         -777.82 +/-  0.13 (still evaluating)
+log(Z_2)   =         -777.87 +/-  0.13 (still evaluating)
+log(Z_3)   =         -777.93 +/-  0.13 (still evaluating)
+log(Z_4)   =         -778.19 +/-  0.14 (still evaluating)
+log(Z_5)   =         -779.63 +/-  0.14
+log(Z_6)   =         -780.69 +/-  0.15
+
+
+
+ ____________________________________________________ 
+|                                                    |
+| ndead  =        27511                              |
+| log(Z) =         -776.49553 +/-            0.13282 |
+|____________________________________________________|
+Worker  3: efficient MPI parallelisation; wait_time/slice_time=    0.57068975E-01
+Worker  4: efficient MPI parallelisation; wait_time/slice_time=    0.54079804E-01
+Worker  5: efficient MPI parallelisation; wait_time/slice_time=    0.61956516E-01
+Worker  1: efficient MPI parallelisation; wait_time/slice_time=    0.73657847E-01
+Worker  7: efficient MPI parallelisation; wait_time/slice_time=    0.78551386E-01
+Worker  6: efficient MPI parallelisation; wait_time/slice_time=    0.56236294E-01
+Worker  2: efficient MPI parallelisation; wait_time/slice_time=    0.83718299E-01
+Worker  9: efficient MPI parallelisation; wait_time/slice_time=    0.14486158E+00
+Worker 13: efficient MPI parallelisation; wait_time/slice_time=    0.12311241E+00
+Worker 12: efficient MPI parallelisation; wait_time/slice_time=    0.12866769E+00
+Worker 11: efficient MPI parallelisation; wait_time/slice_time=    0.13512293E+00
+Worker  8: efficient MPI parallelisation; wait_time/slice_time=    0.12866528E+00
+Worker 15: efficient MPI parallelisation; wait_time/slice_time=    0.12613103E+00
+Worker 10: efficient MPI parallelisation; wait_time/slice_time=    0.12106638E+00
+Worker 14: efficient MPI parallelisation; wait_time/slice_time=    0.11778117E+00
+[0 : polychord] Loading PolyChord's results: samples and evidences.
+[0 : polychord] Finished! Raw PolyChord output stored in 'rh2s2_chains/chain_polychord_raw', with prefix 'chain'
+[0 : polychord] log(Z) = -776.85 +/- 0.132816 ; Z in [0, 0] (68% C.L. log-gaussian)
